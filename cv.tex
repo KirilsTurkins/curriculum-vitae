@@ -1,0 +1,130 @@
+% Personal CV content for Kirils Turkins. Updated 22 October 2026.
+% Layout derived from Zabuzard/CurriculumVitae; see NOTICE.md.
+\documentclass[10pt,a4paper]{twentysecondcv}
+
+\cvname{KIRILS\\TURKINS}
+\cvjobtitle{Software Engineer\\Backend \& Cloud / DevOps}
+\cvavatar{assets/portrait.png}
+\cvaddress{Berlin, Germany}
+\cvmail{turkinskirils@gmail.com}
+\cvlinkedin{kirilsturkins}
+\cvgithub{KirilsTurkins}
+\cvsite{www.solutionwcmd.com}
+\cvproductsite{autodealradar.de}
+\hypersetup{
+  pdftitle={Kirils Turkins - Curriculum Vitae},
+  pdfauthor={Kirils Turkins},
+  pdfsubject={Software Engineer - Backend, Cloud and DevOps},
+  pdfkeywords={Java, Spring Boot, Azure, DevOps, Angular, Unity, Software Engineering}
+}
+
+\begin{document}
+\RaggedRight
+\makesidebarFirst
+
+\section{Profile}
+Software engineer and dual Business Informatics student with professional
+experience in Java/Spring, cloud deployment and operations. Started programming
+at age 12 in 2018, building independent software projects alongside studies.
+Founder and technical lead of SolutionWCMD, coordinating voluntary collaborators
+across engineering and creative disciplines.
+
+\section{Experience}
+\entry{Software Engineer (Dual Student)}
+  {adesso SE \enspace | \enspace Berlin}
+  {September 2025 - present}
+  {\begin{itemize}
+    \item Independently built and delivered an analytics platform's initial VM
+    deployment to a customer. Migrated it to Azure Container Apps, cutting
+    actual monthly server costs by 80\% under the same usage.
+    \item Created a development container running the full web application so
+    its live functionality could be tested; built GitLab pipelines and automated
+    deployment and rollback.
+    \item Designed and implemented Kubernetes orchestration for an application
+    running 11 services on each of three VMs, replacing a Docker-based deployment
+    for greater operational control; organized and delivered a Kubernetes lecture
+    for teammates.
+    \item Identified a feature already available in adesso's internal ecosystem,
+    coordinated with its team and integrated its APIs, freeing capacity for other features.
+    \item Migrated an education platform to Spring Boot 4, upgraded Angular,
+    and implemented WebSockets to enable push notifications.
+    \item Built an IoT calibration simulator to test the solution end to end;
+    informed module requirements, microcontroller choice, communication design
+    and estimated cost per module. Used ESP32/C++, camera integration and
+    Java-based gauge recognition.
+  \end{itemize}}
+
+\entry{Founder \& Technical Lead}
+  {\href{https://www.solutionwcmd.com/}{SolutionWCMD} \enspace | \enspace Independent game in development}
+  {December 2024 - present \enspace | \enspace \href{https://www.solutionwcmd.com/}{solutionwcmd.com}}
+  {\begin{itemize}
+    \item Grew an original game universe and software ecosystem with an
+    interdisciplinary team of voluntary collaborators; planned milestones,
+    onboarded contributors and established code review and release workflows.
+    \item Architected and developed the Unity 6/C\# game: modular gameplay and
+    narrative systems, Addressables, UI, persistence and editor tools.
+    \item Built URP 2D rendering systems and reusable Unity packages;
+    developed the Angular website and supporting Java/Spring services.
+  \end{itemize}}
+
+\entry{Founder \& Technical Lead}
+  {AutoDealRadar \enspace | \enspace Vehicle sourcing \& decision product}
+  {August 2026 - present \enspace | \enspace \href{https://autodealradar.de/}{autodealradar.de}}
+  {Founded a registered business selling subscriptions to vehicle dealers;
+  acquired paying customers through direct outreach. Designed and built the product,
+  connecting vehicle listings with AI-driven recommendations. Developed
+  multi-tenant accounts and native packaging; integrated Stripe and Brevo.
+  Maintain deployment, observability and product documentation.
+  \techline{Angular / TypeScript / Java / Spring Boot / PostgreSQL / Tauri / Docker / Stripe / Brevo}}
+
+\newpage
+\makesidebarSecond
+
+\section{Selected projects}
+\project{Latent Service Fabric}
+  {\href{https://github.com/KirilsTurkins/latent-service-fabric}{Open-source WebAssembly runtime}}
+  {Personal engineering project \enspace | \enspace Experimental alpha}
+  {Designed an experimental runtime that runs independently deployable services
+  with low idle overhead, making better use of shared computing resources.
+  \begin{itemize}
+    \item Implemented shared execution resources with fresh service state and
+    quarantined resources when cleanup could not be confirmed, preventing unsafe reuse.
+    \item Defined versioned service contracts and explicit resource permissions,
+    enabling services written in different languages to interact with bounded access.
+    \item Implemented signed package admission and security profiles that reject
+    unsupported configurations. Services run in-process; stronger isolation is planned.
+  \end{itemize}
+  \techline{Rust / WebAssembly / SDKs / CI / Release engineering}}
+
+\project{SolutionWCMD-Infrastructure}
+  {\href{https://github.com/Solution-WCMD/SolutionWCMD-Infrastructure}{Web platform \& delivery infrastructure}}
+  {Platform engineering \enspace | \enspace Part of SolutionWCMD}
+  {Built a platform monorepo connecting the Angular public portal, typed service
+  contracts and Latent Service Fabric deployment configuration. Established
+  independently versioned releases for the portal and platform components.
+  \techline{Angular / TypeScript / Latent Service Fabric / CI/CD}}
+
+\project{Earlier independent projects}
+  {\href{https://github.com/MrMystery10-del}{github.com/MrMystery10-del}}
+  {Video published 2020 \enspace | \enspace GitHub work: 2022 - 2024}
+  {Created PS3 Minecraft mods and a custom distribution
+  (\href{https://www.youtube.com/watch?v=w2czGQAz05k}{\textcolor{pblue}{video preview}}). Later built Java UI libraries and games, a chess
+  engine and Slirik, an experimental programming language; published Advent of
+  Code solutions across multiple languages.}
+
+\section{Recognition}
+\textbf{adSCAILE Hackathon winner} \textcolor{lightgray}{| adesso SE, 2026}\\
+Won in a two-person team among approximately 200 participants from 12 locations;
+prototyped and presented an AI agent orchestration solution.
+
+\textbf{Bundeswettbewerb Informatik} \textcolor{lightgray}{| BWINF, 2023}\\
+First prize, 14 of 15 points; solved algorithmic problems including an A* implementation.
+
+\section{Education}
+\textbf{Bachelor studies in Business Informatics} \textcolor{lightgray}{| 2025 - present}\\
+Technische Hochschule Wildau; dual study programme with adesso SE.
+
+\textbf{Vocational Gymnasium (Abitur programme)} \textcolor{lightgray}{| 2022 - 2025}\\
+OSZ Informations- und Medizintechnik, Berlin.
+
+\end{document}

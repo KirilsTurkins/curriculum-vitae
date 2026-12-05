@@ -1,0 +1,9 @@
+.build/
+.idea/
+*.iml
+*.class
+
+# Track PDF previews at any depth under output/.
+/output/**
+!/output/**/
+!/output/**/*.pdf
